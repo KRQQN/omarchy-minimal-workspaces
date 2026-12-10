@@ -182,10 +182,13 @@ BarWidget {
     }
   }
 
-  // A theme switch repoints the current theme, which the shell signals by recoloring.
+  // A theme switch replaces the theme folder and pushes its palette to the shell; any
+  // palette color changing is the signal to read the new colors.toml.
   Connections {
     target: Commons.Color
     function onForegroundChanged() { themeColors.reload() }
+    function onBackgroundChanged() { themeColors.reload() }
+    function onAccentChanged() { themeColors.reload() }
   }
 
   readonly property real trailingGap: root.vertical ? 0 : Style.spaceReal(1.5)
