@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "krqqn.minimal-workspaces",
-  "name": "My Workspaces",
+  "name": "Minimal Workspaces",
   "version": "1.0.0",
   "author": "krqqn",
   "description": "Workspace numbers with an accent bar under the active one",
@@ -12,7 +12,7 @@
     "barWidget": "Workspaces.qml"
   },
   "barWidget": {
-    "displayName": "My Workspaces",
+    "displayName": "Minimal Workspaces",
     "description": "Workspace numbers with an accent bar under the active one",
     "category": "Compositor",
     "allowMultiple": false
