@@ -11,7 +11,7 @@ A restyled workspace switcher for the [Omarchy](https://omarchy.org) shell bar.
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/<you>/krux.workspaces.git
+omarchy plugin add https://github.com/KRQQN/krux.workspaces.git
 ```
 
 Then swap it in for the stock widget, in the same place on the bar (`shell.json` reloads on save):
