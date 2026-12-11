@@ -177,7 +177,7 @@ BarWidget {
     path: Commons.Color.currentThemePath + "/colors.toml"
     onLoaded: root.applyThemeColors(themeColors.text())
     onLoadFailed: function(error) {
-      console.warn("krux.workspaces: could not read theme colors:", error)
+      console.warn("krqqn.minimal-workspaces: could not read theme colors:", error)
       root.themeCyan = Commons.Color.accent
     }
   }

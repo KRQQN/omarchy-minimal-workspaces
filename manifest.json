@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "krux.workspaces",
+  "id": "krqqn.minimal-workspaces",
   "name": "My Workspaces",
   "version": "1.0.0",
-  "author": "krux",
+  "author": "krqqn",
   "description": "Workspace numbers with an accent bar under the active one",
   "kinds": [
     "bar-widget"

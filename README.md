@@ -11,14 +11,14 @@ A restyled workspace switcher for the [Omarchy](https://omarchy.org) shell bar.
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/KRQQN/krux.workspaces.git
+omarchy plugin add https://github.com/KRQQN/krqqn.minimal-workspaces.git
 ```
 
 Then swap it in for the stock widget, in the same place on the bar (`shell.json` reloads on save):
 
 ```bash
 f=~/.config/omarchy/shell.json
-jq '.bar.layout |= with_entries(.value |= map(if .id == "omarchy.workspaces" then {id: "krux.workspaces"} else . end))' "$f" > "$f.tmp" && mv "$f.tmp" "$f"
+jq '.bar.layout |= with_entries(.value |= map(if .id == "omarchy.workspaces" then {id: "krqqn.minimal-workspaces"} else . end))' "$f" > "$f.tmp" && mv "$f.tmp" "$f"
 ```
 
 To go back, run the same command with the two ids swapped.
