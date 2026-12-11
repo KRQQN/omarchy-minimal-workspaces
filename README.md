@@ -21,7 +21,15 @@ f=~/.config/omarchy/shell.json
 jq '.bar.layout |= with_entries(.value |= map(if .id == "omarchy.workspaces" then {id: "krqqn.minimal-workspaces"} else . end))' "$f" > "$f.tmp" && mv "$f.tmp" "$f"
 ```
 
-To go back, run the same command with the two ids swapped.
+## Remove
+
+Put the stock widget back first, then remove the plugin:
+
+```bash
+f=~/.config/omarchy/shell.json
+jq '.bar.layout |= with_entries(.value |= map(if .id == "krqqn.minimal-workspaces" then {id: "omarchy.workspaces"} else . end))' "$f" > "$f.tmp" && mv "$f.tmp" "$f"
+omarchy plugin remove krqqn.minimal-workspaces
+```
 
 ## Credits
 
